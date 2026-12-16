@@ -1,0 +1,283 @@
+{
+  "id": "bt-mudnqi45-bjlnn",
+  "name": "Block template 3 card",
+  "createdAt": "2026-09-23T05:23:28.181Z",
+  "updatedAt": "2026-09-23T05:23:28.221Z",
+  "file": "data/bt-mudnqi45-bjlnn.json",
+  "block": {
+    "id": "block-1790141008181-zz2tg",
+    "kind": "split",
+    "direction": "row",
+    "weight": 100,
+    "backgroundColor": "#ffffff",
+    "stackOnMobile": true,
+    "padding": 12,
+    "margin": 0,
+    "borderRadius": 0,
+    "gap": 8,
+    "children": [
+      {
+        "id": "col-1790141008181-x7mk1",
+        "kind": "split",
+        "direction": "column",
+        "weight": 33.333333333333336,
+        "backgroundColor": "#2f2f2f",
+        "layoutColumn": true,
+        "padding": 12,
+        "margin": 0,
+        "marginTop": 0,
+        "marginRight": 0,
+        "marginBottom": 0,
+        "marginLeft": 0,
+        "borderRadius": 8,
+        "children": [
+          {
+            "id": "stack-1790141008181-woa5i",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 0,
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "borderRadius": 0,
+            "height": 193,
+            "children": [
+              {
+                "id": "image-1790141008181-uj7c0",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "transparent",
+                "type": "image",
+                "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b",
+                "alt": "Summer Hero Banner",
+                "align": "center",
+                "verticalAlign": "middle",
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "height": 193
+              }
+            ]
+          },
+          {
+            "id": "stack-1790141008181-mko4d",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 10,
+            "borderRadius": 0,
+            "children": [
+              {
+                "id": "text-1790141008181-paltg",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "#ffffff",
+                "type": "text",
+                "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
+                "awaitingContent": false,
+                "align": "left",
+                "verticalAlign": "top",
+                "fontFamily": "Arial",
+                "fontSize": 16,
+                "lineHeight": 1.5,
+                "color": "#ffffff",
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "richHtml": "<strong>Lorem Ipsum</strong><span style=\"font-family:Open Sans, Arial, sans-serif;font-size:14px\"> is simply dummy text of the printing and typesetting industry. </span>"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "col-1790141008181-wh4lp",
+        "kind": "split",
+        "direction": "column",
+        "weight": 33.333333333333336,
+        "backgroundColor": "#2f2f2f",
+        "layoutColumn": true,
+        "padding": 12,
+        "margin": 0,
+        "marginTop": 0,
+        "marginRight": 0,
+        "marginBottom": 0,
+        "marginLeft": 0,
+        "borderRadius": 8,
+        "children": [
+          {
+            "id": "stack-1790141008181-92pxp",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 0,
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "borderRadius": 6,
+            "height": 191,
+            "children": [
+              {
+                "id": "image-1790141008181-2ru1h",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "transparent",
+                "type": "image",
+                "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b",
+                "alt": "Summer Hero Banner",
+                "align": "center",
+                "verticalAlign": "top",
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "height": 191
+              }
+            ]
+          },
+          {
+            "id": "stack-1790141008181-g7m3b",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 10,
+            "borderRadius": 0,
+            "children": [
+              {
+                "id": "text-1790141008181-mms4f",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "#ffffff",
+                "type": "text",
+                "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
+                "awaitingContent": false,
+                "align": "left",
+                "verticalAlign": "top",
+                "fontFamily": "Arial",
+                "fontSize": 16,
+                "lineHeight": 1.5,
+                "color": "#ffffff",
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "richHtml": "<span style=\"font-weight:700\">Lorem Ipsum</span><span style=\"font-family:Open Sans, Arial, sans-serif;font-size:14px\"> is simply dummy text of the printing and typesetting industry. </span>"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "col-1790141008181-2bci8",
+        "kind": "split",
+        "direction": "column",
+        "weight": 33.333333333333336,
+        "backgroundColor": "#2f2f2f",
+        "layoutColumn": true,
+        "padding": 12,
+        "borderRadius": 8,
+        "children": [
+          {
+            "id": "stack-1790141008181-lhz6k",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 0,
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "borderRadius": 6,
+            "height": 190,
+            "children": [
+              {
+                "id": "image-1790141008181-vl0ar",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "transparent",
+                "type": "image",
+                "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b",
+                "alt": "Summer Hero Banner",
+                "align": "center",
+                "verticalAlign": "middle",
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "height": 190
+              }
+            ]
+          },
+          {
+            "id": "stack-1790141008181-daoe0",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 10,
+            "borderRadius": 0,
+            "children": [
+              {
+                "id": "text-1790141008181-7rofc",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "#ffffff",
+                "type": "text",
+                "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
+                "awaitingContent": false,
+                "align": "left",
+                "verticalAlign": "top",
+                "fontFamily": "Arial",
+                "fontSize": 16,
+                "lineHeight": 1.5,
+                "color": "#ffffff",
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "richHtml": "<span style=\"font-weight:700\">Lorem Ipsum</span><span style=\"font-family:Open Sans, Arial, sans-serif;font-size:14px\"> is simply dummy text of the printing and typesetting industry. </span>"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

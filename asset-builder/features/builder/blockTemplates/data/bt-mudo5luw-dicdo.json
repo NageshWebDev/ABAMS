@@ -1,0 +1,199 @@
+{
+  "id": "bt-mudo5luw-dicdo",
+  "name": "Block template 2 inverted card",
+  "createdAt": "2026-09-23T05:35:12.872Z",
+  "updatedAt": "2026-09-23T05:35:12.915Z",
+  "file": "data/bt-mudo5luw-dicdo.json",
+  "block": {
+    "id": "block-1790141712872-vjqb1",
+    "kind": "split",
+    "direction": "row",
+    "weight": 100,
+    "backgroundColor": "#ffffff",
+    "stackOnMobile": true,
+    "padding": 12,
+    "margin": 0,
+    "borderRadius": 0,
+    "gap": 8,
+    "children": [
+      {
+        "id": "col-1790141712872-bpu5p",
+        "kind": "split",
+        "direction": "column",
+        "weight": 50,
+        "backgroundColor": "#2f2f2f",
+        "layoutColumn": true,
+        "padding": 12,
+        "margin": 0,
+        "marginTop": 0,
+        "marginRight": 0,
+        "marginBottom": 0,
+        "marginLeft": 0,
+        "borderRadius": 8,
+        "children": [
+          {
+            "id": "stack-1790141712872-3ayds",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 0,
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "borderRadius": 6,
+            "height": 390,
+            "children": [
+              {
+                "id": "image-1790141712872-arlyy",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "transparent",
+                "type": "image",
+                "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b",
+                "alt": "Summer Hero Banner",
+                "align": "center",
+                "verticalAlign": "middle",
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "height": 390
+              }
+            ]
+          },
+          {
+            "id": "stack-1790141712872-phc92",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 10,
+            "borderRadius": 0,
+            "children": [
+              {
+                "id": "text-1790141712872-kq6m4",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "#ffffff",
+                "type": "text",
+                "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets.",
+                "awaitingContent": false,
+                "align": "left",
+                "verticalAlign": "top",
+                "fontFamily": "Arial",
+                "fontSize": 16,
+                "lineHeight": 1.5,
+                "color": "#ffffff",
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "richHtml": "<strong>Lorem Ipsum</strong><span style=\"font-family:Open Sans, Arial, sans-serif;font-size:14px\"> is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets.</span>"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "col-1790141712872-wavmy",
+        "kind": "split",
+        "direction": "column",
+        "weight": 50,
+        "backgroundColor": "#2f2f2f",
+        "layoutColumn": true,
+        "padding": 12,
+        "margin": 0,
+        "marginTop": 0,
+        "marginRight": 0,
+        "marginBottom": 0,
+        "marginLeft": 0,
+        "borderRadius": 8,
+        "children": [
+          {
+            "id": "stack-1790141712872-hilv5",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 10,
+            "borderRadius": 0,
+            "children": [
+              {
+                "id": "text-1790141712872-y49jc",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "#ffffff",
+                "type": "text",
+                "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets.",
+                "awaitingContent": false,
+                "align": "left",
+                "verticalAlign": "top",
+                "fontFamily": "Arial",
+                "fontSize": 16,
+                "lineHeight": 1.5,
+                "color": "#ffffff",
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "richHtml": "<strong>Lorem Ipsum</strong><span style=\"font-family:Open Sans, Arial, sans-serif;font-size:14px\"> is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets.</span>"
+              }
+            ]
+          },
+          {
+            "id": "stack-1790141712872-qoqtr",
+            "kind": "split",
+            "direction": "column",
+            "weight": 50,
+            "backgroundColor": "transparent",
+            "slotStack": true,
+            "padding": 0,
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "borderRadius": 6,
+            "height": 391,
+            "children": [
+              {
+                "id": "image-1790141712872-k7n9q",
+                "kind": "content",
+                "weight": 100,
+                "backgroundColor": "transparent",
+                "type": "image",
+                "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b",
+                "alt": "Summer Hero Banner",
+                "align": "center",
+                "verticalAlign": "middle",
+                "padding": 0,
+                "borderRadius": 8,
+                "paddingTop": 0,
+                "paddingRight": 0,
+                "paddingBottom": 0,
+                "paddingLeft": 0,
+                "height": 391
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

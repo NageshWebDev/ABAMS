@@ -1,0 +1,28 @@
+# dependencies / build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# local artifacts
+outbox/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.DS_Store
+*.pem

@@ -1,0 +1,475 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #fafafa;
+  --foreground: #18181b;
+  --surface: #ffffff;
+  --muted: #71717a;
+  --border: #e4e4e7;
+  --accent: #18181b;
+
+  --app-bg: #f4f4f5;
+  --app-surface: #ffffff;
+  --app-surface-2: #fafafa;
+  --app-muted: #f4f4f5;
+  --app-hover: #f4f4f5;
+  --app-border: #e4e4e7;
+  --app-border-subtle: #f4f4f5;
+  --app-border-strong: #d4d4d8;
+  --app-fg: #18181b;
+  --app-fg-secondary: #3f3f46;
+  --app-muted-fg: #71717a;
+  --app-subtle: #8b8b94;
+  --app-faint: #d4d4d8;
+  --app-accent: #dc2626;
+  --app-accent-hover: #b91c1c;
+  --app-accent-fg: #ffffff;
+  --app-accent-soft: #fef2f2;
+  --app-accent-soft-fg: #b91c1c;
+  --app-accent-link: #b91c1c;
+  --app-danger: #be123c;
+  --app-danger-hover: #9f1239;
+  --app-danger-fg: #ffffff;
+  --app-danger-soft: #fff1f2;
+  --app-danger-soft-fg: #9f1239;
+  --app-danger-border: #be123c;
+  --app-shadow: rgba(24, 24, 27, 0.08);
+
+  --sidebar-bg: #ffffff;
+  --sidebar-border: #e4e4e7;
+  --sidebar-fg: #18181b;
+  --sidebar-muted: #71717a;
+  --sidebar-hover: #f4f4f5;
+  --sidebar-active: #dc2626;
+  --sidebar-active-fg: #ffffff;
+
+  /* Projects file-tree explorer */
+  --explorer-bg: #f8f8f8;
+  --explorer-bg-hover: #e4e4e7;
+  --explorer-bg-active: #fee2e2;
+  --explorer-border: #e5e7eb;
+  --explorer-text: #3b3b3b;
+  --explorer-text-dim: #6b7280;
+  --explorer-text-bright: #111827;
+  --explorer-accent: #dc2626;
+  --explorer-icon: #6b7280;
+  --explorer-icon-hover: rgba(0, 0, 0, 0.06);
+
+  --preview-stage: #f4f4f5;
+  --preview-stage-empty: #fafafa;
+  --preview-checker: #ececef;
+  --artboard: #ffffff;
+  --artboard-outline: transparent;
+  --artboard-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dark {
+  --background: #18181b;
+  --foreground: #fafafa;
+  --surface: #222228;
+  --muted: #a1a1aa;
+  --border: #3f3f46;
+  --accent: #fafafa;
+
+  --app-bg: #18181b;
+  --app-surface: #222228;
+  --app-surface-2: #1e1e24;
+  --app-muted: #27272a;
+  --app-hover: #27272a;
+  --app-border: #3f3f46;
+  --app-border-subtle: #27272a;
+  --app-border-strong: #52525b;
+  --app-fg: #fafafa;
+  --app-fg-secondary: #e4e4e7;
+  --app-muted-fg: #a1a1aa;
+  --app-subtle: #85858e;
+  --app-faint: #52525b;
+  --app-accent: #ef4444;
+  --app-accent-hover: #f87171;
+  --app-accent-fg: #18181b;
+  --app-accent-soft: rgba(239, 68, 68, 0.16);
+  --app-accent-soft-fg: #fca5a5;
+  --app-accent-link: #f87171;
+  --app-danger: #fb7185;
+  --app-danger-hover: #fda4af;
+  --app-danger-fg: #18181b;
+  --app-danger-soft: rgba(251, 113, 133, 0.16);
+  --app-danger-soft-fg: #fda4af;
+  --app-danger-border: #fb7185;
+  --app-shadow: rgba(0, 0, 0, 0.45);
+
+  --sidebar-bg: #141418;
+  --sidebar-border: #27272a;
+  --sidebar-fg: #fafafa;
+  --sidebar-muted: #a1a1aa;
+  --sidebar-hover: #27272a;
+  --sidebar-active: #dc2626;
+  --sidebar-active-fg: #ffffff;
+
+  --explorer-bg: #141416;
+  --explorer-bg-hover: #1f1f23;
+  --explorer-bg-active: #3f1d1d;
+  --explorer-border: #27272a;
+  --explorer-text: #d4d4d8;
+  --explorer-text-dim: #71717a;
+  --explorer-text-bright: #fafafa;
+  --explorer-accent: #f87171;
+  --explorer-icon: #a1a1aa;
+  --explorer-icon-hover: rgba(255, 255, 255, 0.08);
+
+  --preview-stage: #242428;
+  --preview-stage-empty: #1e1e22;
+  --preview-checker: #27272a;
+  --artboard: #ffffff;
+  --artboard-outline: #3f3f46;
+  --artboard-shadow: 0 0 0 1px #3f3f46, 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+@theme inline {
+  --color-app-bg: var(--app-bg);
+  --color-app-surface: var(--app-surface);
+  --color-app-surface-2: var(--app-surface-2);
+  --color-app-muted: var(--app-muted);
+  --color-app-hover: var(--app-hover);
+  --color-app-border: var(--app-border);
+  --color-app-border-subtle: var(--app-border-subtle);
+  --color-app-border-strong: var(--app-border-strong);
+  --color-app-fg: var(--app-fg);
+  --color-app-fg-secondary: var(--app-fg-secondary);
+  --color-app-muted-fg: var(--app-muted-fg);
+  --color-app-subtle: var(--app-subtle);
+  --color-app-faint: var(--app-faint);
+  --color-app-accent: var(--app-accent);
+  --color-app-accent-hover: var(--app-accent-hover);
+  --color-app-accent-fg: var(--app-accent-fg);
+  --color-app-accent-soft: var(--app-accent-soft);
+  --color-app-accent-soft-fg: var(--app-accent-soft-fg);
+  --color-app-accent-link: var(--app-accent-link);
+  --color-app-danger: var(--app-danger);
+  --color-app-danger-hover: var(--app-danger-hover);
+  --color-app-danger-fg: var(--app-danger-fg);
+  --color-app-danger-soft: var(--app-danger-soft);
+  --color-app-danger-soft-fg: var(--app-danger-soft-fg);
+  --color-app-danger-border: var(--app-danger-border);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Light, thin scrollbar — stays light even when the app is in dark mode */
+.thin-scroll {
+  color-scheme: light;
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4d8 transparent;
+}
+
+.thin-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 999px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* Builder workspace follows the app theme. The artboard stays white paper. */
+.builder-stage {
+  background-color: #e7e7eb;
+  background-image: radial-gradient(
+    rgba(24, 24, 27, 0.16) 1px,
+    transparent 1px
+  );
+  background-size: 16px 16px;
+}
+
+.dark .builder-stage {
+  background-color: #1c1c1f;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.07) 1px,
+    transparent 1px
+  );
+}
+
+.builder-artboard {
+  background-color: var(--artboard);
+  box-shadow: var(--artboard-shadow);
+  outline: 1px solid var(--artboard-outline);
+}
+
+.builder-shell {
+  color-scheme: light;
+}
+
+.dark .builder-shell {
+  color-scheme: dark;
+}
+
+.dark .builder-shell .bg-white:not(.builder-artboard, .builder-artboard *) {
+  background-color: var(--app-surface);
+}
+
+.dark .builder-shell .bg-white\/95:not(.builder-artboard *) {
+  background-color: color-mix(in srgb, var(--app-surface) 95%, transparent);
+}
+
+.dark .builder-shell .bg-zinc-50:not(.builder-artboard *),
+.dark .builder-shell .bg-zinc-50\/80:not(.builder-artboard *) {
+  background-color: var(--app-surface-2);
+}
+
+.dark .builder-shell .bg-zinc-100:not(.builder-artboard *) {
+  background-color: var(--app-muted);
+}
+
+.dark .builder-shell .bg-zinc-200:not(.builder-artboard *),
+.dark .builder-shell .bg-zinc-200\/60:not(.builder-artboard *) {
+  background-color: var(--app-border);
+}
+
+.dark .builder-shell .text-zinc-950:not(.builder-artboard *),
+.dark .builder-shell .text-zinc-900:not(.builder-artboard *),
+.dark .builder-shell .text-zinc-800:not(.builder-artboard *) {
+  color: var(--app-fg);
+}
+
+.dark .builder-shell .text-zinc-700:not(.builder-artboard *),
+.dark .builder-shell .text-zinc-600:not(.builder-artboard *) {
+  color: var(--app-fg-secondary);
+}
+
+.dark .builder-shell .text-zinc-500:not(.builder-artboard *),
+.dark .builder-shell .text-zinc-400:not(.builder-artboard *) {
+  color: var(--app-muted-fg);
+}
+
+.dark .builder-shell .border-zinc-100:not(.builder-artboard *),
+.dark .builder-shell .border-zinc-200:not(.builder-artboard *) {
+  border-color: var(--app-border);
+}
+
+.dark .builder-shell .border-zinc-300:not(.builder-artboard *),
+.dark .builder-shell .border-zinc-400:not(.builder-artboard *) {
+  border-color: var(--app-border-strong);
+}
+
+.dark .builder-shell .ring-zinc-200:not(.builder-artboard *),
+.dark .builder-shell .ring-zinc-200\/80:not(.builder-artboard *) {
+  --tw-ring-color: var(--app-border);
+}
+
+.dark .builder-shell .divide-zinc-200:not(.builder-artboard *) > :not(:last-child) {
+  border-color: var(--app-border);
+}
+
+.dark .builder-shell .hover\:bg-zinc-50:hover:not(.builder-artboard *),
+.dark .builder-shell .hover\:bg-white:hover:not(.builder-artboard *) {
+  background-color: var(--app-hover);
+}
+
+.dark .builder-shell .hover\:bg-zinc-100:hover:not(.builder-artboard *) {
+  background-color: var(--app-border);
+}
+
+.dark .builder-shell .hover\:text-zinc-950:hover:not(.builder-artboard *),
+.dark .builder-shell .hover\:text-zinc-900:hover:not(.builder-artboard *),
+.dark .builder-shell .hover\:text-zinc-800:hover:not(.builder-artboard *),
+.dark .builder-shell .hover\:text-zinc-700:hover:not(.builder-artboard *) {
+  color: var(--app-fg);
+}
+
+.dark .builder-shell .hover\:border-zinc-300:hover:not(.builder-artboard *) {
+  border-color: var(--app-border-strong);
+}
+
+.dark .builder-shell .focus\:border-zinc-200:focus:not(.builder-artboard *),
+.dark .builder-shell .focus\:border-zinc-300:focus:not(.builder-artboard *) {
+  border-color: var(--app-accent);
+}
+
+.dark .builder-shell .focus\:bg-zinc-50:focus:not(.builder-artboard *) {
+  background-color: var(--app-surface-2);
+}
+
+.dark .builder-shell .placeholder\:text-zinc-400:not(.builder-artboard *)::placeholder {
+  color: var(--app-subtle);
+}
+
+.preview-stage {
+  /* HTML preview pan viewport */
+}
+
+.package-preview-stage {
+  background-color: var(--preview-stage);
+  background-image: radial-gradient(
+    rgba(24, 24, 27, 0.16) 1px,
+    transparent 1px
+  );
+  background-size: 16px 16px;
+}
+
+.dark .package-preview-stage {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.07) 1px,
+    transparent 1px
+  );
+}
+
+.package-preview-stage-empty {
+  background-color: var(--preview-stage-empty);
+  background-image:
+    linear-gradient(45deg, var(--preview-checker) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--preview-checker) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--preview-checker) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--preview-checker) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+
+/* Shared page chrome */
+.page-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--app-subtle);
+}
+
+.page-title {
+  margin-top: 0.35rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--app-fg);
+}
+
+.page-subtitle {
+  margin-top: 0.35rem;
+  font-size: 0.875rem;
+  color: var(--app-muted-fg);
+}
+
+/* Home and login — dotted stage follows the app theme. */
+.home-page {
+  --home-stage: #f3f3f5;
+  --home-stage-deep: #e8e8ec;
+  --home-paper: #18181b;
+  --home-ink: #18181b;
+  --home-copy: rgba(24, 24, 27, 0.68);
+  --home-mist: #71717a;
+  --home-dot: rgba(24, 24, 27, 0.18);
+  --home-line: rgba(24, 24, 27, 0.1);
+  --home-board: #ffffff;
+  --home-board-alt: #f7f7f8;
+  --home-board-line: rgba(24, 24, 27, 0.12);
+  --home-chrome: rgba(24, 24, 27, 0.28);
+  --home-ghost: rgba(24, 24, 27, 0.16);
+  --home-ghost-soft: rgba(24, 24, 27, 0.07);
+  --home-dash: rgba(24, 24, 27, 0.18);
+  --home-shadow: 0 24px 60px rgba(24, 24, 27, 0.1);
+  --home-sep: rgba(24, 24, 27, 0.2);
+  background-color: var(--home-stage);
+  color-scheme: light;
+}
+
+.dark .home-page {
+  --home-stage: #242428;
+  --home-stage-deep: #1e1e22;
+  --home-paper: #f2f4f6;
+  --home-ink: #ffffff;
+  --home-copy: rgba(255, 255, 255, 0.65);
+  --home-mist: #8b8b93;
+  --home-dot: rgba(255, 255, 255, 0.14);
+  --home-line: rgba(255, 255, 255, 0.1);
+  --home-board: #323238;
+  --home-board-alt: #2c2c32;
+  --home-board-line: rgba(255, 255, 255, 0.15);
+  --home-chrome: rgba(255, 255, 255, 0.3);
+  --home-ghost: rgba(255, 255, 255, 0.22);
+  --home-ghost-soft: rgba(255, 255, 255, 0.1);
+  --home-dash: rgba(255, 255, 255, 0.15);
+  --home-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  --home-sep: rgba(255, 255, 255, 0.2);
+  color-scheme: dark;
+}
+
+.home-stage,
+.home-stage-deep {
+  background-color: var(--home-stage);
+  background-image: radial-gradient(var(--home-dot) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.home-stage-deep {
+  background-color: var(--home-stage-deep);
+}
+
+@keyframes home-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes home-type-in {
+  from {
+    opacity: 0;
+    letter-spacing: 0.08em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: -0.03em;
+  }
+}
+
+.home-fade-2 {
+  animation: home-fade-up 0.85s ease-out 0.12s both;
+}
+
+.home-fade-3 {
+  animation: home-fade-up 0.85s ease-out 0.28s both;
+}
+
+.home-fade-art {
+  animation: home-fade-up 1s ease-out 0.15s both;
+}
+
+.home-type-marquee {
+  animation: home-type-in 1s ease-out 0.2s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-fade-2,
+  .home-fade-3,
+  .home-fade-art,
+  .home-type-marquee {
+    animation: none;
+  }
+}
